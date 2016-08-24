@@ -1,8 +1,7 @@
-## Welcome to the AutoMate wiki
+Welcome to the AutoMate wiki
 
-### Extensions overview
-
-[XCTestCase extensions]
-[XCUIApplication extensions](XCUIElement extensions)
-[XCUIElement extensions](XCUIElement extensions)
-[XCUIElementQuery extensions](XCUIElement extensions)
+#### XCTest extensions
+* [XCTestCase extensions](XCTestCase extensions)
+* [XCUIApplication extensions](XCUIApplication extensions)
+* [XCUIElement extensions](XCUIElement extensions)
+* [XCUIElementQuery extensions](XCUIElementQuery extensions)
