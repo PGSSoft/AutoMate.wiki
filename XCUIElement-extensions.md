@@ -1,5 +1,9 @@
 Overview of extensions to `XCUIElement` provided by AutoMate.
 
+* [`var isVisible : Bool`](#var-isvisible--bool)
+* [`func swipe(from startVector: CGVector, to stopVector: CGVector)`](#func-swipefrom-startvector-cgvector-to-stopvector-cgvector)
+* [`func swipe(to element: XCUIElement, avoidKeyboard: Bool)`](#func-swipeto-element-xcuielement-avoidkeyboard-bool)
+
 ##### `var isVisible : Bool`
 
 ~~~swift
@@ -21,7 +25,7 @@ scroll.swipe(from: CGVector(dx: 0 dy: 0), to: CGVector(dx: 1, dy: 1))
 Swipe is an alternative to `swipeUp`, `swipeDown`, `swipeLeft` and `swipeBottom` methods provided by XCTest. It lets you specify coordinates on the screen (relative to the view on which the method is called). In the snippet, swipe is performed from left top corner to bottom right.
 
 
-##### `func swipe(to element: XCUIElement, avoidKeyboard: Bool = true, from app: XCUIApplication = XCUIApplication())`
+##### `func swipe(to element: XCUIElement, avoidKeyboard: Bool)`
 
 ~~~swift
 let scroll = app.scrollViews.element
@@ -30,4 +34,3 @@ scroll.swipe(to:button)
 ~~~
 
 This variation of swipe scrolls the screen until given element becomes visible. Note that XCTest automatically does the scrolling during `tap()`, but the method is still useful in some situations, for example to reveal element from behind keyboard.
-
