@@ -1,5 +1,6 @@
 Overview of extensions to `XCUIElement` provided by AutoMate.
 #### Table of contents
+* [`var any: XCUIElementQuery`](#var-any-xcuielementquery)
 * [`var isVisible : Bool`](#var-isvisible--bool)
 * [`func swipe(from startVector: CGVector, to stopVector: CGVector)`](#func-swipefrom-startvector-cgvector-to-stopvector-cgvector)
 * [`func swipe(to element: XCUIElement, avoidKeyboard: Bool)`](#func-swipeto-element-xcuielement-avoidkeyboard-bool)
@@ -9,6 +10,15 @@ Overview of extensions to `XCUIElement` provided by AutoMate.
 * [`func tapLeftButtonOnSystemAlert()`](#func-tapleftbuttononsystemalert)
 
 #### Snippets
+
+
+##### `var any: XCUIElementQuery`
+~~~swift
+//check that the first cells has any subviews
+XCTAssertTrue(app.cells.elementBoundByIndex(0).any.count > 0)
+~~~
+Creates a query that matches all descendants of the element.
+
 
 ##### `var isVisible : Bool`
 
