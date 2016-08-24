@@ -3,7 +3,7 @@ Overview of extensions to `XCTestCase` provided by AutoMate.
 * [`func waitForElementToExist(element: XCUIElement, timeout: NSTimeInterval)`](#func-waitforelementtoexistelement-xcuielement-timeout-nstimeinterval)
 * [`func waitForVisibleElement(element: XCUIElement, timeout: NSTimeInterval)`](#func-waitforvisibleelementelement-xcuielement-timeout-nstimeinterval)
 
-#### Examples
+#### Snippets
 
 ##### `func waitForElementToExist(element: XCUIElement, timeout: NSTimeInterval)`
 ~~~swift
