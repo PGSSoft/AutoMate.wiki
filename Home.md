@@ -1,4 +1,4 @@
-Welcome to the AutoMate wiki
+Welcome to the AutoMate wiki.
 
 #### XCTest extensions
 * [XCTestCase extensions](XCTestCase extensions)
