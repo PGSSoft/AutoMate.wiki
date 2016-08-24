@@ -47,9 +47,11 @@ Indicates if tests are running inside iOS simulator, by looking for specific env
 
 
 ##### `var actualDeviceType: DeviceType`
+~~~swift
 if app.actualDeviceType == .iPhone47 && app.deviceType == .iPhone40 {
     print("Detected iPhone 6 in zoom mode")
 }
+~~~
 Bigger phones may have zoom mode enabled. In that case reported screen size will be smaller. It's still possible to check actual device type by examining the device identifier.
 
 
