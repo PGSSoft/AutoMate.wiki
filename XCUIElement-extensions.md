@@ -35,7 +35,7 @@ XCTAssertTrue(button.isVisible)
 
 ~~~swift
 let scroll = app.scrollViews.element
-scroll.swipe(from: CGVector(dx: 0 dy: 0), to: CGVector(dx: 1, dy: 1))
+scroll.swipe(from: CGVector(dx: 0, dy: 0), to: CGVector(dx: 1, dy: 1))
 ~~~
 Swipe is an alternative to `swipeUp`, `swipeDown`, `swipeLeft` and `swipeBottom` methods provided by XCTest. It lets you specify coordinates on the screen (relative to the view on which the method is called). In the snippet, swipe is performed from left top corner to bottom right.
 
