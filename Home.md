@@ -1,1 +1,1 @@
-Welcome to the AutoMate wiki!
+[XCUIElement extensions](XCUIElement extensions)
