@@ -44,7 +44,7 @@ This variation of swipe scrolls the screen until given element becomes visible. 
 let textField = app.textFields.element
 textField.clearTextField()
 ~~~
-XCTest doesn't provide straightforward method to delete text from textField. This `clearTextField` solves it by removing text character by character, until textField is empty.
+XCTest doesn't provide straightforward method to delete text from textField. `clearTextField` solves it by removing text character by character, until the textField is empty.
 
 
 ##### `func clearAndType(text: String)`
@@ -52,7 +52,7 @@ XCTest doesn't provide straightforward method to delete text from textField. Thi
 let textField = app.textFields.element
 textField.clearAndType("text")
 ~~~
-seful if there is chance that the element contains text already. This helper method will execute `clearTextField` and then type the provided string.
+Useful if there is chance that the element contains text already. This helper method will execute `clearTextField` and then type the provided string.
 
 
 ##### `func tapWithOffset(offset: CGVector)`
