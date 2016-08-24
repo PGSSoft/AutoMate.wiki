@@ -8,7 +8,7 @@ Overview of extensions to `XCTestCase` provided by AutoMate.
 ##### `func waitForElementToExist(element: XCUIElement, timeout: NSTimeInterval)`
 ~~~swift
 let button = app.buttons.element
-waitForElementForExist(button)
+waitForElementToExist(button)
 ~~~
 This method will wait for the given element to exist. It's implemented by executing `waitForExpectationsWithTimeout` underneath.
 
