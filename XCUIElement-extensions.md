@@ -1,8 +1,10 @@
 Overview of extensions to `XCUIElement` provided by AutoMate.
-
+#### Table of contents
 * [`var isVisible : Bool`](#var-isvisible--bool)
 * [`func swipe(from startVector: CGVector, to stopVector: CGVector)`](#func-swipefrom-startvector-cgvector-to-stopvector-cgvector)
 * [`func swipe(to element: XCUIElement, avoidKeyboard: Bool)`](#func-swipeto-element-xcuielement-avoidkeyboard-bool)
+
+#### Snippets
 
 ##### `var isVisible : Bool`
 
