@@ -17,3 +17,9 @@
         SoftwareKeyboards([.EnglishCanada, .GermanGermany])
     ]).configure(app).launch()
     ```
+
+## Predefined arguments
+
+### System language
+
+## Creating custom launch arguments
