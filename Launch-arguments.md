@@ -19,7 +19,7 @@ TestLauncher(options: [
     SystemLanguages([.English, .German]),
     SystemLocale(language: .English, country: .Canada),
     SoftwareKeyboards([.EnglishCanada, .GermanGermany])
-    ]).configure(app).launch()
+]).configure(app).launch()
 ```
 
 ### Predefined arguments
@@ -28,7 +28,7 @@ AutoMate has predefined launch argument types for most common system launch argu
 #### System languages
 Swift expression | Generated strings
 --- | ---
-`SystemLanguages([.English, .Polish])` | `-AppleLanguages ("pl")`
+`SystemLanguages([.English, .Polish])` or<br>`[.English, .Polish] as SystemLanguages` | `-AppleLanguages ("pl")`
 
 #### System locale
 Swift expression | Generated strings
@@ -39,15 +39,16 @@ Swift expression | Generated strings
 
 Swift expression | Generated strings
 --- | ---
-`HardwareKeyboards([HardwareKeyboard.Bengali])` | `-AppleKeyboards ("bn@hw=Bangla")`
-`SoftwareKeyboards([SoftwareKeyboard.Bengali])` | `-AppleKeyboards ("bn@sw=Bengali")`
+`[.Bengali] as SoftwareKeyboards` | `-AppleKeyboards ("bn@hw=Bangla")`
+`[.Bengali] as HardwareKeyboards`  | `-AppleKeyboards ("bn@sw=Bengali")`
 
 Keyboards can be also joined together:
 ~~~swift
-SystemKeyboards(
-    software: SoftwareKeyboards([SoftwareKeyboard.Bengali]), 
-    hardware: HardwareKeyboards([HardwareKeyboard.Bengali])
-) //Generated strings: -AppleKeyboards ("bn@sw=Bengali", "bn@hw=Bangla")
+var softwareKeyboards: SoftwareKeyboards = [.Bengali]
+var hardwareKeyboards: HardwareKeyboards = [.Bengali]
+
+var keyboards = SystemKeyboards(software: softwareKeyboards, hardware: hardwareKeyboards)
+//Generated strings: -AppleKeyboards ("bn@sw=Bengali", "bn@hw=Bangla")
 ~~~
 
 #### Core Data options
@@ -117,4 +118,13 @@ struct NumbersArgument: LaunchArgumentWithMultipleValues {
         self.values = values
     }
 }
+~~~
+Custom arguments can then be used as follows:
+~~~swift
+let app = XCUIApplication()
+TestLauncher(options: [
+    CustomArgument(),
+    Server.Testing,
+    NumbersArgument([NumbersArgument.Value(value:5)]),
+]).configure(app).launch()
 ~~~
