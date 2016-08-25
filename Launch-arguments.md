@@ -98,10 +98,6 @@ enum Server: String, LaunchArgumentWithSingleValue, LaunchArgumentValue {
     var argumentKey: String {
         return "Server"
     }
-
-    var value: LaunchArgumentValue {
-        return self
-    }
 }
 ~~~
 Multiple values of launch option would be formatted according to Apple's convention i.e. `-MagicNumbers (1, 2)`:
@@ -113,15 +109,12 @@ struct NumbersArgument: LaunchArgumentWithMultipleValues {
             return "\(value)"
         }
     }
-
+    
+    let argumentKey = "MagicNumbers"
+    var values: [Value]
+    
     init(_ values: [Value]) {
         self.values = values
-    }
-
-    var values: [Value]
-
-    var argumentKey: String {
-        return "MagicNumbers"
     }
 }
 ~~~
