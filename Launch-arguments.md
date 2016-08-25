@@ -23,7 +23,7 @@ TestLauncher(options: [
 ```
 
 ### Predefined arguments
-AutoMate contains many predefined launch argument handlers for system types. Below are shown examples with corresponding generated strings that would be set on the `XCUIApplication` instance.
+AutoMate has predefined launch argument types for most common system launch arguments. Below are shown examples of each of them, with corresponding generated strings that would be set on the `XCUIApplication` instance.
 
 #### System languages
 Swift expression | Generated strings
