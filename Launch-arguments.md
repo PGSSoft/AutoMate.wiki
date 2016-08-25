@@ -40,12 +40,12 @@ Swift expression | Generated strings
 Swift expression | Generated strings
 --- | ---
 `HardwareKeyboards([HardwareKeyboard.Bengali])` | `"-AppleKeyboards", "(\"bn@hw=Bangla\")"`
-`SoftwareKeyboards([HardwareKeyboard.Bengali])` | `"-AppleKeyboards", "(\"bn@sw=Bengali\")"`
+`SoftwareKeyboards([SoftwareKeyboard.Bengali])` | `"-AppleKeyboards", "(\"bn@sw=Bengali\")"`
 
 Keyboards can be also joined together:
 ~~~swift
 SystemKeyboards(
-    software:HardwareKeyboards([HardwareKeyboard.Bengali]), 
+    software: SoftwareKeyboards([SoftwareKeyboard.Bengali]), 
     hardware: HardwareKeyboards([HardwareKeyboard.Bengali])
 ) //Generated strings: "-AppleKeyboards", "(\"bn@sw=Bengali\", \"bn@hw=Bangla\")"
 ~~~
